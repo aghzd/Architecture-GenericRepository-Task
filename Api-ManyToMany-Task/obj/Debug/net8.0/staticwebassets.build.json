@@ -1,0 +1,11 @@
+{
+  "Version": 1,
+  "Hash": "ucdwCLAhWZ6DLDvl0DCiLcEErD3ov9PIGZnj1Vvrf+A=",
+  "Source": "Api-ManyToMany-Task",
+  "BasePath": "_content/Api-ManyToMany-Task",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": []
+}

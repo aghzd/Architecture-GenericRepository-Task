@@ -1,0 +1,107 @@
+[
+  {
+    "ContainingType": "Api_ManyToMany_Task.Controllers.Admin.AuthorController",
+    "Method": "Create",
+    "RelativePath": "api/admin/Author/Create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Api_ManyToMany_Task.DTOs.Author.AuthorCreateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_ManyToMany_Task.Controllers.Admin.AuthorController",
+    "Method": "Delete",
+    "RelativePath": "api/admin/Author/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "id",
+        "Type": "",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_ManyToMany_Task.Controllers.Admin.AuthorController",
+    "Method": "Edit",
+    "RelativePath": "api/admin/Author/Edit/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "request",
+        "Type": "Api_ManyToMany_Task.DTOs.Author.AuthorEditDto",
+        "IsRequired": true
+      },
+      {
+        "Name": "id",
+        "Type": "",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_ManyToMany_Task.Controllers.Client.AuthorController",
+    "Method": "GetAll",
+    "RelativePath": "api/Author/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_ManyToMany_Task.Controllers.Client.AuthorController",
+    "Method": "GetById",
+    "RelativePath": "api/Author/GetById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_ManyToMany_Task.Controllers.Client.AuthorController",
+    "Method": "Search",
+    "RelativePath": "api/Author/Search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  }
+]
