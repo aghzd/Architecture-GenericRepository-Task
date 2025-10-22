@@ -26,11 +26,6 @@
       {
         "Name": "id",
         "Type": "System.Int32",
-        "IsRequired": false
-      },
-      {
-        "Name": "id",
-        "Type": "",
         "IsRequired": true
       }
     ],
@@ -47,16 +42,64 @@
       {
         "Name": "id",
         "Type": "System.Int32",
-        "IsRequired": false
+        "IsRequired": true
       },
       {
         "Name": "request",
         "Type": "Api_ManyToMany_Task.DTOs.Author.AuthorEditDto",
         "IsRequired": true
-      },
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_ManyToMany_Task.Controllers.Admin.BookController",
+    "Method": "Create",
+    "RelativePath": "api/admin/Book/Create",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "model",
+        "Type": "Api_ManyToMany_Task.DTOs.Book.BookCreateDto",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_ManyToMany_Task.Controllers.Admin.BookController",
+    "Method": "Delete",
+    "RelativePath": "api/admin/Book/Delete/{id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
       {
         "Name": "id",
-        "Type": "",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_ManyToMany_Task.Controllers.Admin.BookController",
+    "Method": "Edit",
+    "RelativePath": "api/admin/Book/Edit/{id}",
+    "HttpMethod": "PUT",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "model",
+        "Type": "Api_ManyToMany_Task.DTOs.Book.BookEditDto",
         "IsRequired": true
       }
     ],
@@ -92,6 +135,80 @@
     "ContainingType": "Api_ManyToMany_Task.Controllers.Client.AuthorController",
     "Method": "Search",
     "RelativePath": "api/Author/Search",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "name",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_ManyToMany_Task.Controllers.Client.BookController",
+    "Method": "Filter",
+    "RelativePath": "api/Book/Filter",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "color",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_ManyToMany_Task.Controllers.Client.BookController",
+    "Method": "FilterByAuthor",
+    "RelativePath": "api/Book/FilterByAuthor",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "author",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_ManyToMany_Task.Controllers.Client.BookController",
+    "Method": "GetAll",
+    "RelativePath": "api/Book/GetAll",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_ManyToMany_Task.Controllers.Client.BookController",
+    "Method": "GetById",
+    "RelativePath": "api/Book/GetById",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "id",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Api_ManyToMany_Task.Controllers.Client.BookController",
+    "Method": "Search",
+    "RelativePath": "api/Book/Search",
     "HttpMethod": "GET",
     "IsController": true,
     "Order": 0,

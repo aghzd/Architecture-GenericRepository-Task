@@ -139,3 +139,4 @@ C:\Users\user\Desktop\PB104\API\Api-ManyToMany-Task\Api-ManyToMany-Task\obj\Debu
 C:\Users\user\Desktop\PB104\API\Api-ManyToMany-Task\Api-ManyToMany-Task\obj\Debug\net8.0\Api-ManyToMany-Task.pdb
 C:\Users\user\Desktop\PB104\API\Api-ManyToMany-Task\Api-ManyToMany-Task\obj\Debug\net8.0\Api-ManyToMany-Task.genruntimeconfig.cache
 C:\Users\user\Desktop\PB104\API\Api-ManyToMany-Task\Api-ManyToMany-Task\obj\Debug\net8.0\ref\Api-ManyToMany-Task.dll
+C:\Users\user\Desktop\PB104\API\Api-ManyToMany-Task\Api-ManyToMany-Task\obj\Debug\net8.0\Api-ManyToMany-Task.sourcelink.json

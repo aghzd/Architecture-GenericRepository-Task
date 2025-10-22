@@ -39,20 +39,21 @@ namespace Api_ManyToMany_Task.Services
             var author = await _context.Authors.FindAsync(id);
             if (author == null) throw new NotFoundException("Author not found");
 
-            _mapper.Map<Author>(request);
+            _mapper.Map(request,author);
             await _context.SaveChangesAsync();
         }
 
         public async Task<IEnumerable<AuthorDto>> GetAllAsync()
         {
-            var authors = _context.Authors.Include(a=>a.BookAuthors)
+            var authors = await _context.Authors.Include(a=>a.BookAuthors)
                                           .ThenInclude(a=>a.Book).ToListAsync();
             return _mapper.Map<IEnumerable<AuthorDto>>(authors);
         }
 
         public async Task<AuthorDto> GetByIdAsync(int id)
         {
-            var author = await _context.Authors.FindAsync(id);
+            var author = await _context.Authors.Include(a=>a.BookAuthors)
+                                               .ThenInclude (a=>a.Book).FirstOrDefaultAsync(a=>a.Id==id);
             if (author == null) throw new NotFoundException("Author not found");
 
             return _mapper.Map<AuthorDto>(author);
@@ -60,7 +61,8 @@ namespace Api_ManyToMany_Task.Services
 
         public async Task<IEnumerable<AuthorDto>> SearchByNameAsync(string name)
         {
-            var authors = await _context.Authors.Where(a=>a.Name.Contains(name)).ToListAsync();
+            var authors = await _context.Authors.Include(a => a.BookAuthors)
+                                               .ThenInclude(a => a.Book).Where(a=>a.Name.Contains(name)).ToListAsync();
 
             return _mapper.Map<IEnumerable<AuthorDto>>(authors);
         }

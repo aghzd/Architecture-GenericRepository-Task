@@ -24,7 +24,7 @@ namespace Api_ManyToMany_Task.Controllers.Admin
         }
 
         [HttpDelete("{id}")]
-        public async Task<IActionResult> Delete([FromQuery] int id)
+        public async Task<IActionResult> Delete([FromRoute] int id)
         {
             try
             {
@@ -37,7 +37,7 @@ namespace Api_ManyToMany_Task.Controllers.Admin
             }
         }
         [HttpPut("{id}")]
-        public async Task<IActionResult> Edit([FromQuery] int id, [FromBody] AuthorEditDto request)
+        public async Task<IActionResult> Edit([FromRoute] int id, [FromBody] AuthorEditDto request)
         {
             try
             {

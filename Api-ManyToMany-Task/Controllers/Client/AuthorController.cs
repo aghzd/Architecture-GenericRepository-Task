@@ -36,7 +36,7 @@ namespace Api_ManyToMany_Task.Controllers.Client
         [HttpGet]
         public async Task<IActionResult> Search([FromQuery] string name)
         {
-            var authors = _authorService.SearchByNameAsync(name);
+            var authors = await _authorService.SearchByNameAsync(name);
             return Ok(authors);
         }
     }

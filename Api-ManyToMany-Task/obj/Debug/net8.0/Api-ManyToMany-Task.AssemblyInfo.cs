@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Api-ManyToMany-Task")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e1d22e66f1add2c17dd01e08a895eaf1734f2f74")]
 [assembly: System.Reflection.AssemblyProductAttribute("Api-ManyToMany-Task")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Api-ManyToMany-Task")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

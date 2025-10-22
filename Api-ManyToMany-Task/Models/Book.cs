@@ -3,8 +3,7 @@
     public class Book:BaseEntity
     {
         public string Name { get; set; }
-        public int Color { get; set; }
+        public string Color { get; set; }
         public ICollection<BookAuthor> BookAuthors { get; set; }
-
     }
 }
